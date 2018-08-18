@@ -5,24 +5,24 @@ Navigate to:
 
 2. [Project Description](https://github.com/abhishekjain16/urban-connections/wiki/Project)
 
-3. [USE CASE 1] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-1)
+3. [USE CASE 1](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-1)
 
-4. [USE CASE 2] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-2)
+4. [USE CASE 2](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-2)
 
-5. [USE CASE 3] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-3)
+5. [USE CASE 3](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-3)
 
-6. [USE CASE 4] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-4)
+6. [USE CASE 4](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-4)
 
-7. [USE CASE 5] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-5)
+7. [USE CASE 5](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-5)
 
-8. [USE CASE 6] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-6)
+8. [USE CASE 6](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-6)
 
-9. [USE CASE 7] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-7)
+9. [USE CASE 7](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-7)
 
-10.[USE CASE 8] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-8)
+10.[USE CASE 8](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-8)
 
-11.[USE CASE 9] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-9)
+11.[USE CASE 9](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-9)
 
-12.[USE CASE 10] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-10)
+12.[USE CASE 10](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-10)
 
-13.[USE CASE 11] (https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-11)
+13.[USE CASE 11](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-11)
