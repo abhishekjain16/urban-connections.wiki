@@ -12,5 +12,5 @@ ID:pass:: admin:admin
 
 
 Login as any business owner.
-ID:password:: alice:password
+ID:password:: alice:alice
 -> Owner can create new staff members
