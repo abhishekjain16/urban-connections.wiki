@@ -1,7 +1,7 @@
 Welcome to the urban-connections wiki!
 
-[VIDEO PRESENTATION URL:]()
-URL: 
+[VIDEO PRESENTATION URL:](https://youtu.be/cBxcFMY24p8)
+URL: https://youtu.be/cBxcFMY24p8
 
 Navigate to:
 1. [Design](https://github.com/abhishekjain16/urban-connections/wiki/Design)
@@ -29,4 +29,4 @@ Navigate to:
 12.[USE CASE 10](https://github.com/abhishekjain16/urban-connections/wiki/USE-CASE-10)
 
 
-[Video Presentation]("Insert Youtube Link here")
+[Video Presentation]("https://youtu.be/cBxcFMY24p8")
