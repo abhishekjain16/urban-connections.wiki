@@ -9,7 +9,7 @@ Admin can see all the users.
 --------------------------------------------
 Owners can see all their staff
 id: alice
-password: password
+password: alice
 
 Under the staff tab of an user, list of all staff working under them would be shown.
 
