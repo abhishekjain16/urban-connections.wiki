@@ -3,7 +3,7 @@
 Identified user login:
 
 Id: charlie 
-password: password
+password: charlie
 
 An identified user(logged in) can see the details on the business details page.
 Only for identified users, add order button would be displayed.
