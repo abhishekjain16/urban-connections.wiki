@@ -1,7 +1,7 @@
 #User orders something from the business
 
 id: charlie
-password: password
+password: charlie
 
 
 Once you enter with a identified user. You can search for the business and go to the business detail page.
