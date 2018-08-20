@@ -1,3 +1,9 @@
-Domain object into domain object
+#Domain object into domain object
 
-Add orderitems into orders
+ID: dan
+password: brown
+
+Search for a business ( it should be claimed to proceed further)
+Click on Place an order
+Add items into cart
+Click on checkout
